@@ -2,7 +2,7 @@
 
 Engineer working on robotics, rocketry, and geothermal energy projects in Kenya.
 
-- 🔭 Currently working on: <a href="https://nakujaproject.com/" target="_blank" rel="noopener noreferrer">Nakuja Project</a>, <a href="https://roboticsdojo.github.io/" target="_blank" rel="noopener noreferrer">Robotics Dojo</a>
-- 📫 Contact: <a href="https://x.com/moyahima" target="_blank" rel="noopener noreferrer">X</a>
+- 🔭 Currently working on: [Nakuja Project](https://nakujaproject.com/), [Robotics Dojo](https://roboticsdojo.github.io/)
+- 📫 Contact: [X](https://x.com/moyahima)
 
-<a href="https://www.buymeacoffee.com/shoaokc" target="_blank" rel="noopener noreferrer"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50"></a>
+<a href="https://www.buymeacoffee.com/shoaokc"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="50"></a>
